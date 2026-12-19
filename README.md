@@ -10,7 +10,7 @@ ___
 >Along with\
 `PHP` and `SQL`.
 *** 
-
+* along with basic `JSON` and `Batch`
  <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github.com/Hardik30102010/Hardik30102010/blob/output/github-snake-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://github.com/Hardik30102010/Hardik30102010/blob/output/github-snake.svg">
